@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ToolMitra offers free online calculators, image utilities, text tools and converters.">
+  <title>ToolMitra - Free Online Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">Tool<span>Mitra</span></a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navigation">
+    <a href="index.html">Home</a>
+    <a href="#tools">All Tools</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">FREE ONLINE UTILITIES</span>
+    <h1>All Your Online Tools<br><span>In One Place</span></h1>
+    <p>Fast, simple and free online tools for your everyday needs.</p>
+    <a href="#tools" class="main-btn">Explore Tools →</a>
+  </div>
+</section>
+
+<section class="tools-section" id="tools">
+
+  <div class="section-heading">
+    <h2>Explore Our Tools</h2>
+    <p>Choose your required tool below.</p>
+  </div>
+
+  <input
+    type="search"
+    id="searchInput"
+    class="search"
+    placeholder="Search your tool..."
+  >
+
+  <div class="categories">
+    <button class="filter active" data-category="all">All</button>
+    <button class="filter" data-category="calculator">Calculators</button>
+    <button class="filter" data-category="text">Text Tools</button>
+    <button class="filter" data-category="image">Image Tools</button>
+    <button class="filter" data-category="utility">Utilities</button>
+  </div>
+
+  <div class="tool-grid" id="toolGrid">
+
+    <article class="tool-card" data-category="calculator">
+      <div class="tool-icon">🎂</div>
+      <h3>Age Calculator</h3>
+      <p>Calculate your exact age.</p>
+      <button onclick="openTool('age')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="calculator">
+      <div class="tool-icon">₹</div>
+      <h3>EMI Calculator</h3>
+      <p>Calculate your monthly loan EMI.</p>
+      <button onclick="openTool('emi')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="calculator">
+      <div class="tool-icon">%</div>
+      <h3>GST Calculator</h3>
+      <p>Calculate GST amount easily.</p>
+      <button onclick="openTool('gst')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="calculator">
+      <div class="tool-icon">📊</div>
+      <h3>Percentage Calculator</h3>
+      <p>Calculate percentage instantly.</p>
+      <button onclick="openTool('percentage')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="calculator">
+      <div class="tool-icon">⚖️</div>
+      <h3>BMI Calculator</h3>
+      <p>Calculate body mass index.</p>
+      <button onclick="openTool('bmi')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="text">
+      <div class="tool-icon">Aa</div>
+      <h3>Word Counter</h3>
+      <p>Count words and characters.</p>
+      <button onclick="openTool('word')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="utility">
+      <div class="tool-icon">▦</div>
+      <h3>QR Generator</h3>
+      <p>Create QR codes from text or links.</p>
+      <button onclick="openTool('qr')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="image">
+      <div class="tool-icon">🖼️</div>
+      <h3>Image Compressor</h3>
+      <p>Compress your images.</p>
+      <button onclick="openTool('image')">Use Tool →</button>
+    </article>
+
+    <article class="tool-card" data-category="utility">
+      <div class="tool-icon">⇄</div>
+      <h3>Unit Converter</h3>
+      <p>Convert length and weight units.</p>
+      <button onclick="openTool('unit')">Use Tool →</button>
+    </article>
+
+  </div>
+  <p id="noResults" hidden>No tools found.</p>
+</section>
+
+<div class="modal" id="toolModal" hidden>
+  <div class="modal-content">
+    <button class="close" onclick="closeTool()">×</button>
+    <h2 id="toolTitle">Online Tool</h2>
+    <div id="toolBody"></div>
+  </div>
+</div>
+
+<footer>
+  <h2>ToolMitra</h2>
+  <p>Free online tools for everyone.</p>
+  <div class="footer-links">
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+  <p>© <span id="year"></span> ToolMitra. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
