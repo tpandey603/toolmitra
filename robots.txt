@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tpandey603.github.io/toolmitra/sitemap.xml
